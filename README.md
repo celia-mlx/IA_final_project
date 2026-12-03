@@ -27,6 +27,7 @@ rag-app/
   requirements.txt
   .env.example
   .gitignore
+  pruebas                 #3 capturas de pantalla de respuestas
   download_muchocine.py   # genera el corpus en data/
   data/                   # 60 documentos .md
   chroma/                 # índice persistente (ignorado por git)
